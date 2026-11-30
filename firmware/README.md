@@ -6,7 +6,7 @@
 
 1. [wifi_config.example.h](lidar_wifi/wifi_config.example.h) dosyasını `lidar_wifi/wifi_config.h` olarak kopyala. Ağ bilgilerini ve erişim noktası parolasını kendi kopyanda doldur.
 2. Arduino IDE'de **ESP32S3 Dev Module** seç. [Kart ayarları](lidar_wifi/sketch.yaml) 16 MB flash ve OPI PSRAM yapılandırmasını gösterir. Programlama için kartın COM USB-C bağlantısını kullan.
-3. ESP32 ve bilgisayarı aynı Wi-Fi ağına bağla. Alternatif olarak ESP32'nin erişim noktasına bağlan. TCP akışı LiDAR'ın ham paketlerini taşır. ROS 2 kullanırken bunları `sensor_msgs/msg/LaserScan` mesajlarına dönüştüren bir köprü gerekir.
+3. ESP32 ve bilgisayarı aynı Wi-Fi ağına bağla. Alternatif olarak ESP32'nin erişim noktasına bağlan. TCP akışını [masaüstü SLAM uygulamasıyla](../slam/README.md) aç. ROS 2 kullanırken bunları `sensor_msgs/msg/LaserScan` mesajlarına dönüştüren bir köprü gerekir.
 
 ## Kablolama
 
