@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "description": {"": "Create and export the 2WD V2 chassis"},
+  "version": "2.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac"
+}

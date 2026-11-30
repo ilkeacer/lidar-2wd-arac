@@ -1,0 +1,10 @@
+*.3mf binary
+*.f3d binary
+*.stl binary
+*.step binary
+*.png binary
+*.md text eol=lf
+*.py text eol=lf
+*.ino text eol=lf
+*.h text eol=lf
+*.json text eol=lf
